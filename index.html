@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2 Ships RW LLC · Rare Finds. Real Value. Veteran-Owned.</title>
+<meta name="description" content="2 Ships RW LLC is a veteran-owned company in Southern California. We turn opportunity into execution through strategy, AI-enabled systems, marketing, partnerships and commerce.">
+<meta name="theme-color" content="#09070a">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="2 Ships RW LLC">
+<meta property="og:title" content="2 Ships RW LLC · Build the next move.">
+<meta property="og:description" content="Rare Finds. Real Value. Veteran-Owned. Strategy, AI-enabled systems, marketing, partnerships and commerce.">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="fonts/leckerli-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ibm-plex-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* The 2 Ships RW OS look on the web: the OS's own fonts (OFL, in fonts/), its colors, glass panels and its sky.
+   Colors: black, ruby red, dragon green and dark Japanese orange in small touches. No gold in the page itself;
+   the gold in the crest is part of the crest, which is used exactly as supplied. */
+@font-face{font-family:"Leckerli One";src:url("fonts/leckerli-one-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("fonts/space-grotesk-latin-wght-normal.woff2") format("woff2");font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url("fonts/ibm-plex-sans-latin-wght-normal.woff2") format("woff2");font-weight:100 700;font-style:normal;font-display:swap}
+:root{
+  --bg:#09070a; --chrome:rgba(13,10,13,.62); --panel:rgba(22,17,21,.54); --panel-2:rgba(255,255,255,.045);
+  --ctl:rgba(255,255,255,.06); --ctl-hover:rgba(255,255,255,.11);
+  --line:rgba(255,255,255,.10); --line-2:rgba(255,255,255,.20);
+  --text:#f5f3f0; --text-2:#d6d2d7; --text-3:#aaa5ad;
+  --ruby:#c01020; --ruby-deep:#780b17;
+  --orange:#e8691f; --orange-text:#f89a56; --orange-ring:#f08a45; --orange-wash:rgba(232,105,31,.14);
+  --green:#4cc783; --green-wash:rgba(76,199,131,.13);
+  --script:"Leckerli One","Snell Roundhand",cursive;
+  --ui:"Space Grotesk","Avenir Next",system-ui,sans-serif;
+  --body:"IBM Plex Sans","Avenir Next",system-ui,sans-serif;
+  --r-ctl:10px; --r-card:16px; --lift:0 12px 32px rgba(0,0,0,.30);
+  --wrap:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px;background:var(--bg)}
+body{margin:0;color:var(--text);font:17px/1.6 var(--body);-webkit-font-smoothing:antialiased;min-height:100vh}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--orange-ring);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--ruby);color:#fff;padding:10px 14px;border-radius:var(--r-ctl);font:600 15px var(--ui);text-decoration:none}
+.skip:focus{top:12px}
+
+/* the sky: black, a ruby glow top right, a faint green one bottom left, still stars on top (as in the OS) */
+.sky{position:fixed;inset:0;z-index:-2;pointer-events:none;background:
+  radial-gradient(90vmax 70vmax at 100% 0%,rgba(140,14,30,.30),rgba(120,11,23,.10) 38%,transparent 68%),
+  radial-gradient(80vmax 60vmax at 0% 100%,rgba(18,92,52,.20),rgba(14,60,36,.07) 40%,transparent 70%),
+  radial-gradient(120vmax 90vmax at 50% 45%,transparent 55%,rgba(0,0,0,.35) 100%),
+  var(--bg)}
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+
+/* top bar: glass, one hairline, the crest and the name; menu is Home first, then A to Z */
+.top{position:sticky;top:0;z-index:10;background:var(--chrome);border-bottom:1px solid var(--line);-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%)}
+.top-in{max-width:var(--wrap);margin:0 auto;padding:10px 24px;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.brand img{width:44px}
+.brand span{font:700 17px/1 var(--ui);letter-spacing:.02em}
+.top nav{display:flex;gap:4px;margin-left:auto}
+.top nav a{font:500 15px/1 var(--ui);color:var(--text-2);text-decoration:none;padding:10px 12px;border-radius:var(--r-ctl);border:1px solid transparent;transition:background-color .3s,color .3s,border-color .3s}
+.top nav a:hover{background:var(--ctl);color:var(--text)}
+.top nav a[aria-current]{background:var(--orange-wash);border-color:rgba(232,105,31,.28);color:var(--orange-text)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:var(--r-ctl);font:600 16px/1.1 var(--ui);letter-spacing:.01em;text-decoration:none;border:1px solid transparent;transition:background-color .3s,border-color .3s,color .3s}
+.btn.primary{background:var(--ruby);color:#fff;border-color:var(--ruby)}
+.btn.primary:hover{background:var(--ruby-deep);border-color:var(--ruby-deep)}
+.btn.ghost{background:var(--ctl);color:var(--text);border-color:var(--line-2)}
+.btn.ghost:hover{background:var(--ctl-hover)}
+.btn.sm{min-height:42px;padding:10px 16px;font-size:15px}
+
+main{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:48px;min-height:min(calc(100vh - 70px),860px);padding:56px 0 64px}
+.tag{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;padding:8px 14px;border:1px solid var(--line-2);border-radius:999px;background:rgba(0,0,0,.25);font:600 13px/1 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--orange-text)}
+.tag{flex-wrap:wrap;row-gap:4px} .tag .ph{white-space:nowrap}
+.tag .dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px var(--green-wash);flex:none}
+h1{font:400 clamp(52px,7.4vw,96px)/1.04 var(--script);margin:0 0 22px;color:#fff}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.6;color:var(--text-2);max-width:34em;margin:0 0 32px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.crest{margin:0;display:flex;flex-direction:column;align-items:center;gap:18px}
+.crest img{width:min(100%,480px)}
+.crest figcaption{font:500 12.5px/1.6 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--text-3);text-align:center;max-width:30em}
+
+.sec{padding:88px 0 24px}
+.num{display:flex;align-items:center;gap:12px;margin:0 0 10px;font:600 13px/1 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--text-3)}
+.num::before{content:"";width:26px;height:3px;background:var(--ruby);flex:none}
+h2{font:400 clamp(38px,4.6vw,56px)/1.12 var(--script);color:#fff;margin:0 0 28px}
+h3{font:600 19px/1.3 var(--ui);margin:0 0 8px;color:var(--text)}
+.glass{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--lift);-webkit-backdrop-filter:blur(16px) saturate(130%);backdrop-filter:blur(16px) saturate(130%)}
+.intro{max-width:40em;color:var(--text-2);margin:-8px 0 28px;font-size:18px}
+
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:start}
+.big{font:400 clamp(21px,2.2vw,27px)/1.5 var(--body);margin:0}
+.not{padding:22px 24px}
+.not p{margin:0;color:var(--text-2)}
+.traits{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.traits li{padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-ctl);background:var(--panel-2);color:var(--text-2);font-size:15.5px}
+.traits b{color:var(--text);font-weight:600}
+
+.routes{padding:24px 24px 18px;margin-bottom:22px}
+.routes svg{width:100%;height:auto;display:block}
+.route{fill:none;stroke-width:4;stroke-linecap:round}
+.route.a{stroke:var(--ruby)} .route.b{stroke:var(--green)} .route.o{stroke:var(--text-2)}
+.wp.a{fill:var(--ruby)} .wp.b{fill:var(--green)}
+.goal{fill:var(--orange)} .goal-ring{fill:none;stroke:var(--orange);stroke-opacity:.45;stroke-width:2;vector-effect:non-scaling-stroke}
+.js .route{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s cubic-bezier(.4,0,.2,1)}
+.js .route.o{transition-duration:.6s;transition-delay:1.2s}
+.js .routes.on .route{stroke-dashoffset:0}
+.legend{list-style:none;display:flex;flex-wrap:wrap;gap:10px 26px;padding:0;margin:14px 0 0;font:600 12.5px/1 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--text-3)}
+.legend li{display:flex;align-items:center;gap:10px}
+.k{display:inline-block;width:22px;height:4px}
+.k.a{background:var(--ruby)} .k.b{background:var(--green)} .k.o{width:10px;height:10px;border-radius:50%;background:var(--orange)}
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.steps li{padding:20px 20px 22px}
+.steps .n{display:block;font:700 13px/1 var(--ui);letter-spacing:.16em;color:var(--orange-text);margin-bottom:14px}
+.steps p{margin:0;color:var(--text-2);font-size:15.5px}
+
+.cards{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.card{grid-column:span 2;padding:22px 22px 24px;transition:border-color .3s}
+.card:nth-child(4),.card:nth-child(5){grid-column:span 3}
+.card:hover{border-color:rgba(232,105,31,.32)}
+.card p{margin:0;color:var(--text-2);font-size:15.5px}
+.ic{display:inline-flex;width:46px;height:46px;align-items:center;justify-content:center;border-radius:12px;background:var(--orange-wash);color:var(--orange-text);margin-bottom:16px}
+.ic svg{width:22px;height:22px}
+.who{margin-top:44px}
+.who ul{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:4px 28px}
+.who li{position:relative;padding:12px 0 12px 30px;border-bottom:1px solid var(--line);color:var(--text-2)}
+.who li::before{content:"";position:absolute;left:4px;top:24px;width:12px;height:2px;background:var(--green)}
+
+.contact{padding:32px 32px 30px;max-width:720px}
+.contact p{margin:0 0 20px;font-size:19px;color:var(--text-2)}
+.contact .mail{margin:16px 0 0;font:500 15px var(--ui);letter-spacing:.04em;color:var(--text-3)}
+.contact .mail a{text-decoration:none;border-bottom:1px solid var(--line-2)}
+.contact .mail a:hover{color:var(--text);border-color:var(--orange)}
+
+.foot{margin-top:96px;border-top:1px solid var(--line);background:var(--chrome);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.foot-in{max-width:var(--wrap);margin:0 auto;padding:26px 24px 34px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.foot-in img{width:44px}
+.foot-in div{display:flex;flex-direction:column;gap:2px}
+.foot-in strong{font:700 16px var(--ui)}
+.foot-in span{font-size:14px;color:var(--text-3)}
+.foot-in p{margin:0 0 0 auto;font:500 13px var(--ui);letter-spacing:.06em;color:var(--text-3)}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;min-height:0;padding-top:36px;gap:26px}
+  .crest{order:-1}
+  .crest img{width:min(62vw,300px)}
+  .about{grid-template-columns:1fr}
+  .traits,.steps,.cards{grid-template-columns:repeat(2,1fr)}
+  .card,.card:nth-child(4){grid-column:auto}
+  .card:nth-child(5){grid-column:1/-1}
+}
+@media (max-width:760px){
+  .top-in{flex-wrap:wrap;gap:8px 12px;padding:10px 16px}
+  .top nav{order:3;width:100%;margin:0;overflow-x:auto;scrollbar-width:none}
+  .top nav a{padding:8px 10px;font-size:14.5px;white-space:nowrap}
+  .top-cta{margin-left:auto}
+  main{padding:0 18px}
+  .sec{padding-top:64px}
+  .who ul{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .top-cta{display:none}
+  .top nav{justify-content:space-between;gap:0}
+  .top nav a{padding:8px 6px;font-size:13.5px}
+  .crest img{width:min(56vw,230px)}
+  .crest figcaption{display:none}
+  .tag{font-size:11.5px;letter-spacing:.1em;column-gap:6px}
+  .traits,.steps,.cards{grid-template-columns:1fr}
+  .card:nth-child(5){grid-column:auto}
+  .actions .btn{flex:1 1 100%}
+  .foot-in p{margin:6px 0 0}
+  .contact{padding:24px 20px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .btn,.card,.top nav a{transition:none}
+  .js .route{transition:none;stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sky" aria-hidden="true"></div>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#home">
+      <img src="assets/crest-96.png" width="96" height="94" alt="">
+      <span>2 Ships RW LLC</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#approach">Approach</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn primary sm top-cta" href="#contact">Start a Conversation</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="home" aria-labelledby="home-h">
+    <div class="hero-text">
+      <p class="tag"><span class="dot" aria-hidden="true"></span><span class="ph">Rare Finds ·</span> <span class="ph">Real Value ·</span> <span class="ph">Veteran-Owned</span></p>
+      <h1 id="home-h">Build the next move.</h1>
+      <p class="lead">2 Ships RW LLC turns opportunity into execution through strategy, AI-enabled systems, marketing, partnerships and commerce.</p>
+      <div class="actions">
+        <a class="btn primary" href="#contact">Start a Conversation</a>
+        <a class="btn ghost" href="#capabilities">Explore Capabilities</a>
+      </div>
+    </div>
+    <figure class="crest">
+      <img src="assets/crest.png" width="700" height="684" alt="The 2 Ships RW LLC crest: two vessels on one heading, a compass, a lion and a green dragon inside a rope ring.">
+      <figcaption>Two vessels on one heading · a compass for judgment · a dragon for tenacity</figcaption>
+    </figure>
+  </section>
+
+  <section class="sec" id="about" aria-labelledby="about-h">
+    <p class="num">01 · About</p>
+    <h2 id="about-h">Who we are</h2>
+    <div class="about">
+      <p class="big">A veteran-led company in Southern California, combining strategic planning, modern AI tools, disciplined operations, relationship development and commercial problem-solving.</p>
+      <div class="glass not">
+        <h3>What we are not</h3>
+        <p>A narrow product seller, a single-service consultancy or a military-themed brand. Broad in capability, never vague.</p>
+      </div>
+    </div>
+    <ul class="traits">
+      <li><b>Operator,</b> not commentator</li>
+      <li><b>Strategic,</b> never academic</li>
+      <li><b>Confident,</b> without exaggeration</li>
+      <li><b>Technically current,</b> without AI hype</li>
+      <li><b>Veteran-led,</b> without costume</li>
+      <li><b>Broad in capability,</b> precise in language</li>
+    </ul>
+  </section>
+
+  <section class="sec" id="approach" aria-labelledby="approach-h">
+    <p class="num">02 · Approach</p>
+    <h2 id="approach-h">Two routes, one objective</h2>
+    <p class="intro">We bring structure to opportunity. Strategy and execution travel side by side and meet at the result you are after.</p>
+    <div class="glass routes">
+      <svg viewBox="0 0 900 220" role="img" aria-labelledby="routes-t">
+        <title id="routes-t">Route A, strategy, and Route B, execution, come together at one objective.</title>
+        <path class="route o" pathLength="1" d="M706 110 H 850"/>
+        <path class="route a" pathLength="1" d="M24 44 C 360 44, 520 110, 720 110"/>
+        <path class="route b" pathLength="1" d="M24 176 C 360 176, 520 110, 720 110"/>
+        <circle class="wp a" cx="24" cy="44" r="6"/>
+        <circle class="wp b" cx="24" cy="176" r="6"/>
+        <circle class="wp a" cx="423" cy="77" r="5"/>
+        <circle class="wp b" cx="423" cy="143" r="5"/>
+        <circle class="goal-ring" cx="868" cy="110" r="17"/>
+        <circle class="goal" cx="868" cy="110" r="9"/>
+      </svg>
+      <ul class="legend">
+        <li><i class="k a" aria-hidden="true"></i>Route A · Strategy</li>
+        <li><i class="k b" aria-hidden="true"></i>Route B · Execution</li>
+        <li><i class="k o" aria-hidden="true"></i>Objective</li>
+      </ul>
+    </div>
+    <ol class="steps">
+      <li class="glass"><span class="n">01</span><h3>Identify the objective</h3><p>Get clear on what a win looks like before anything gets built.</p></li>
+      <li class="glass"><span class="n">02</span><h3>Build the plan and the network</h3><p>Put the right plan, people and partners in place.</p></li>
+      <li class="glass"><span class="n">03</span><h3>Use technology for leverage</h3><p>Modern tools, AI included, only where they make the work better.</p></li>
+      <li class="glass"><span class="n">04</span><h3>Move the work to a result</h3><p>Keep it moving until there is something practical to show for it.</p></li>
+    </ol>
+  </section>
+
+  <section class="sec" id="capabilities" aria-labelledby="cap-h">
+    <p class="num">03 · Capabilities</p>
+    <h2 id="cap-h">What we do</h2>
+    <div class="cards">
+      <article class="glass card">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></span>
+        <h3>Strategy</h3>
+        <p>Find the objective, weigh the options and build a plan that fits your people, time and budget.</p>
+      </article>
+      <article class="glass card">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 17H5"/><path d="M19 7h-9"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></svg></span>
+        <h3>AI-Enabled Systems</h3>
+        <p>Modern AI tools and simple systems, set up where they create real leverage and explained in plain words.</p>
+      </article>
+      <article class="glass card">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12.296 3.464 3.02 3.956"/><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="m6.18 5.276 3.1 3.899"/></svg></span>
+        <h3>Marketing</h3>
+        <p>Campaigns, content and brand work that tell a clear story to the right people.</p>
+      </article>
+      <article class="glass card">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span>
+        <h3>Partnerships</h3>
+        <p>Relationships and introductions that help an opportunity move forward.</p>
+      </article>
+      <article class="glass card">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12"/><path d="M20.27 18.27 22 20"/><path d="M21 10.498V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l.98-.559"/><path d="M3.29 7 12 12l8.71-5"/><path d="m7.5 4.27 8.997 5.148"/><circle cx="18.5" cy="16.5" r="2.5"/></svg></span>
+        <h3>Commerce</h3>
+        <p>Rare finds and real value: sourcing, selling and special projects.</p>
+      </article>
+    </div>
+    <div class="who">
+      <h3>Who we work with</h3>
+      <ul>
+        <li>Small and midsize businesses that need growth structure and execution support</li>
+        <li>Founders and operators with a strong idea but limited bandwidth or systems</li>
+        <li>Professional-service firms looking for modern marketing, AI workflows or partnerships</li>
+        <li>Mission-driven organizations and veteran and community initiatives</li>
+        <li>Brands and investors exploring special projects, commerce or new markets</li>
+        <li>Established experts who need an operating partner to package and launch an opportunity</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="contact" aria-labelledby="contact-h">
+    <p class="num">04 · Contact</p>
+    <h2 id="contact-h">Start a conversation</h2>
+    <div class="glass contact">
+      <p>Tell us what you are working on and where you want it to go.</p>
+      <a class="btn primary" href="mailto:2shipsrwllc@gmail.com?subject=Starting%20a%20conversation">Email 2 Ships RW LLC</a>
+      <p class="mail"><a href="mailto:2shipsrwllc@gmail.com">2shipsrwllc@gmail.com</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <img src="assets/crest-96.png" width="96" height="94" alt="">
+    <div><strong>2 Ships RW LLC</strong><span>Rare Finds. Real Value. Veteran-Owned.</span></div>
+    <p>Veteran-owned · Southern California · © <span id="yr">2026</span> 2 Ships RW LLC</p>
+  </div>
+</footer>
+
+<script>
+document.documentElement.className = "js";
+// still stars, drawn once (the same sky on every visit), redrawn only when the window really changes size
+(function () {
+  var c = document.getElementById("stars"); if (!c || !c.getContext) return;
+  var x = c.getContext("2d"), lastW = 0, lastH = 0, timer;
+  function rnd(s) { return function () { s = s * 16807 % 2147483647; return (s - 1) / 2147483646; }; }
+  function draw() {
+    var w = innerWidth, h = innerHeight;
+    if (w === lastW && Math.abs(h - lastH) < 140) return;
+    lastW = w; lastH = h;
+    var d = Math.min(window.devicePixelRatio || 1, 2);
+    c.width = Math.round(w * d); c.height = Math.round(h * d);
+    x.setTransform(d, 0, 0, d, 0, 0); x.clearRect(0, 0, w, h);
+    var r = rnd(20261209), n = Math.round(w * h / 2600);
+    for (var i = 0; i < n; i++) {
+      var sx = r() * w, sy = r() * h, big = r() > .968, a = .22 + r() * .62, s = big ? 1 + r() * .9 : .3 + r() * .65, t = r();
+      var col = t > .94 ? "255,196,160" : t > .89 ? "190,232,208" : "255,255,255";
+      if (big) { x.fillStyle = "rgba(" + col + "," + (a * .14) + ")"; x.beginPath(); x.arc(sx, sy, s * 3.4, 0, 6.2832); x.fill(); }
+      x.fillStyle = "rgba(" + col + "," + a + ")"; x.beginPath(); x.arc(sx, sy, s, 0, 6.2832); x.fill();
+    }
+  }
+  addEventListener("resize", function () { clearTimeout(timer); timer = setTimeout(draw, 160); });
+  draw();
+})();
+// the two routes draw themselves once, when they come into view
+(function () {
+  var el = document.querySelector(".routes"); if (!el) return;
+  if (!("IntersectionObserver" in window)) { el.classList.add("on"); return; }
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { el.classList.add("on"); io.disconnect(); } }); }, { threshold: .35 });
+  io.observe(el);
+})();
+// the menu shows where you are, the way the OS marks the open page
+(function () {
+  if (!("IntersectionObserver" in window)) return;
+  var links = {};
+  document.querySelectorAll(".top nav a").forEach(function (a) { links[a.getAttribute("href").slice(1)] = a; });
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      for (var k in links) links[k].removeAttribute("aria-current");
+      if (links[e.target.id]) links[e.target.id].setAttribute("aria-current", "location");
+    });
+  }, { rootMargin: "-45% 0px -50% 0px" });
+  Object.keys(links).forEach(function (id) { var s = document.getElementById(id); if (s) io.observe(s); });
+})();
+document.getElementById("yr").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
